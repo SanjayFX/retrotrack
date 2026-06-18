@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules
+/planner_evidence
+/evidence_screenshots
+tmp
+.venv-doc
+.playwright-mcp
